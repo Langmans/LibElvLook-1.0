@@ -1,0 +1,12 @@
+## Interface: 16001, 11509
+## Title: LibElvLook-1.0
+## Notes: The role, class and spec icons and the shadows a player sees in ElvUI, Eltruism's and WindTools' included, for other addons.
+## IconTexture: Interface\Icons\INV_Misc_Gem_Sapphire_02
+## Author: Langmans
+## Version: @project-version@
+## Category: Library
+## X-License: MIT
+## OptionalDeps: ElvUI, ElvUI_EltreumUI, ElvUI_WindTools, Details
+
+Libs\LibStub\LibStub.lua
+lib.xml
